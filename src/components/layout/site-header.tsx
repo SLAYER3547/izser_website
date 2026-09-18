@@ -36,10 +36,10 @@ export function SiteHeader() {
           </a>
 
           <Link
-            href="/#mobil-uygulama"
+            href="/#indir"
             className="button-primary min-h-[42px] whitespace-nowrap rounded-xl px-5 py-2.5 text-[11px]"
           >
-            Mobil Uygulama
+            Uygulamayı İndir
           </Link>
         </div>
 

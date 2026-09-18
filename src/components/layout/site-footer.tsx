@@ -1,5 +1,6 @@
 import Link from "next/link";
 
+import { AppStoreButtons } from "@/components/app/app-store-buttons";
 import { BrandLogo } from "@/components/brand/brand-logo";
 import {
   FacebookIcon,
@@ -9,7 +10,10 @@ import { siteContact } from "@/lib/site-contact";
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-[#202020] bg-[#050505]">
+    <footer
+      id="indir"
+      className="scroll-mt-[var(--header-height)] border-t border-[#202020] bg-[#050505]"
+    >
       <div className="site-container py-12">
         <div className="grid gap-10 lg:grid-cols-[1.2fr_0.75fr_0.9fr_0.9fr]">
           <div>
@@ -24,6 +28,14 @@ export function SiteFooter() {
               süreçlerde bir araya getiren teknoloji
               platformu.
             </p>
+
+            <div className="mt-6">
+              <p className="mb-3 text-[9px] font-black tracking-[0.14em] text-[#666a6f] uppercase">
+                Uygulamayı indir
+              </p>
+
+              <AppStoreButtons />
+            </div>
 
             <div className="mt-6 max-w-[440px] rounded-xl border border-[#292929] bg-[#0d0d0d] px-4 py-3">
               <p className="text-[10px] leading-5 font-medium text-[#777b80]">

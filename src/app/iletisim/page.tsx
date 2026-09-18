@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title: "İletişim",
 
   description:
-    "İZSER ile iletişime geçin. Platform, iş birlikleri ve ürün hakkında bilgi alın.",
+    "izser ile iletişime geçin. Platform, iş birlikleri ve ürün hakkında bilgi alın.",
 
   alternates: {
     canonical: "/iletisim",
@@ -31,13 +31,13 @@ export default function ContactPage() {
           </p>
 
           <h1 className="mt-5 max-w-[780px] text-[43px] leading-[0.98] font-black tracking-[-0.055em] text-white sm:text-[62px]">
-            İzSer hakkında
+            izser hakkında
             <br />
             konuşalım.
           </h1>
 
           <p className="mt-7 max-w-[650px] text-[13px] leading-7 font-medium text-[#909499] sm:text-[15px]">
-            Platform, ürün, iş birlikleri veya İzSer
+            Platform, ürün, iş birlikleri veya izser
             hakkında merak ettiğin konular için doğrudan
             bizimle iletişime geçebilirsin.
           </p>
@@ -50,7 +50,7 @@ export default function ContactPage() {
             <ContactCard
               eyebrow="TELEFON"
               title={siteContact.phone.display}
-              description="İZSER ürün, platform ve iş birliği süreçleri hakkında bilgi için."
+              description="izser ürün, platform ve iş birliği süreçleri hakkında bilgi için."
               href={siteContact.phone.href}
               action="Ara"
             />
@@ -66,7 +66,7 @@ export default function ContactPage() {
             <SocialContactCard
               eyebrow="INSTAGRAM"
               title={siteContact.social.instagram.username}
-              description="İZSER gelişmelerini ve platform duyurularını Instagram üzerinden takip et."
+              description="izser gelişmelerini ve platform duyurularını Instagram üzerinden takip et."
               href={siteContact.social.instagram.href}
               icon={
                 <InstagramIcon className="h-6 w-6" />
@@ -75,8 +75,8 @@ export default function ContactPage() {
 
             <SocialContactCard
               eyebrow="FACEBOOK"
-              title="İZSER"
-              description="İZSER'in Facebook hesabına ulaş ve sosyal medya paylaşımlarını takip et."
+              title="izser"
+              description="izser'in Facebook hesabına ulaş ve sosyal medya paylaşımlarını takip et."
               href={siteContact.social.facebook.href}
               icon={
                 <FacebookIcon className="h-6 w-6" />
@@ -92,11 +92,11 @@ export default function ContactPage() {
                 </p>
 
                 <h2 className="mt-4 max-w-[580px] text-[27px] leading-[1.05] font-black tracking-[-0.04em] text-white sm:text-[34px]">
-                  İZSER bir taşıma şirketi değildir.
+                  izser bir taşıma şirketi değildir.
                 </h2>
 
                 <p className="mt-5 max-w-[650px] text-[11px] leading-6 font-medium text-[#898d92]">
-                  İZSER; servis taşımacılığı sektöründeki
+                  izser; servis taşımacılığı sektöründeki
                   şoförleri, araç sahiplerini ve işverenleri
                   dijital ortamda bir araya getiren teknoloji
                   ve aracılık platformudur.
@@ -105,7 +105,7 @@ export default function ContactPage() {
 
               <div className="rounded-[20px] border border-[#292929] bg-[#101010] p-5">
                 <p className="text-[10.5px] leading-6 font-medium text-[#989ca1]">
-                  İZSER taşıma hizmetini kendisi
+                  izser taşıma hizmetini kendisi
                   gerçekleştirmez, taşıma sözleşmesinin
                   tarafı değildir ve kullanıcıların işvereni
                   veya temsilcisi olarak hareket etmez.
@@ -133,11 +133,11 @@ export default function ContactPage() {
                 </p>
 
                 <h2 className="mt-3 text-[22px] font-black tracking-[-0.03em] text-white">
-                  İzSer&apos;i sosyal medyada takip et.
+                  izser&apos;i sosyal medyada takip et.
                 </h2>
 
                 <p className="mt-3 max-w-[570px] text-[10.5px] leading-5 font-medium text-[#85898e]">
-                  Platform gelişmeleri, duyurular ve İzSer
+                  Platform gelişmeleri, duyurular ve izser
                   ekosistemiyle ilgili içerikler için sosyal
                   medya hesaplarımızı takip edebilirsin.
                 </p>
@@ -148,7 +148,7 @@ export default function ContactPage() {
                   href={siteContact.social.instagram.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="İZSER Instagram hesabını aç"
+                  aria-label="izser Instagram hesabını aç"
                   className="flex h-12 w-12 items-center justify-center rounded-[15px] border border-[#303030] bg-[#101010] text-[#d5d7da] transition-all hover:-translate-y-1 hover:border-[#505050] hover:bg-[#171717] hover:text-white"
                 >
                   <InstagramIcon className="h-[22px] w-[22px]" />
@@ -158,7 +158,7 @@ export default function ContactPage() {
                   href={siteContact.social.facebook.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="İZSER Facebook hesabını aç"
+                  aria-label="izser Facebook hesabını aç"
                   className="flex h-12 w-12 items-center justify-center rounded-[15px] border border-[#303030] bg-[#101010] text-[#d5d7da] transition-all hover:-translate-y-1 hover:border-[#505050] hover:bg-[#171717] hover:text-white"
                 >
                   <FacebookIcon className="h-[22px] w-[22px]" />

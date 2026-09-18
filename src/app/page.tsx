@@ -76,7 +76,7 @@ const features = [
     number: "05",
     title: "Platform İçi Mesajlaşma",
     description:
-      "Eşleşen taraflar İzSer üzerinden iletişime geçebilir ve görüşmelerini tek noktadan yönetebilir.",
+      "Eşleşen taraflar izser üzerinden iletişime geçebilir ve görüşmelerini tek noktadan yönetebilir.",
   },
   {
     number: "06",
@@ -136,7 +136,7 @@ const screenshots = [
     eyebrow: "MESAJLAŞMA",
     title: "Eşleşmelerinle iletişim kur",
     description:
-      "Kabul edilen eşleşmeler sonrasında görüşmelerini İzSer içinden yönet.",
+      "Kabul edilen eşleşmeler sonrasında görüşmelerini izser içinden yönet.",
     color: "#3B82F6",
   },
   {
@@ -154,7 +154,7 @@ const workingSteps = [
     number: "01",
     title: "Hesabını oluştur",
     description:
-      "Şoför, araç sahibi veya işveren rolünü seçerek İzSer hesabını oluştur.",
+      "Şoför, araç sahibi veya işveren rolünü seçerek izser hesabını oluştur.",
   },
   {
     number: "02",
@@ -279,7 +279,7 @@ export default function Home() {
           >
             <div className="absolute top-[15%] left-[-2%] z-10 hidden rounded-2xl border border-[#292929] bg-[#0d0d0d]/90 px-4 py-3 shadow-2xl backdrop-blur-xl lg:block">
               <p className="text-[8px] font-black tracking-[0.12em] text-[#686c71] uppercase">
-                Gerçek İzSer
+                Gerçek izser
               </p>
 
               <p className="mt-1 text-[11px] font-extrabold text-white">
@@ -299,7 +299,7 @@ export default function Home() {
 
             <RealPhonePreview
               src="/app/home.png"
-              alt="İzSer mobil uygulama ana sayfası"
+              alt="izser mobil uygulama ana sayfası"
               priority
             />
           </div>
@@ -314,7 +314,7 @@ export default function Home() {
           <SectionHeading
             eyebrow="KİMLER İÇİN?"
             title="Her rol için kendi çalışma alanı."
-            description="İzSer, servis taşımacılığı ekosistemindeki farklı kullanıcı tiplerine aynı ekranı dayatmak yerine rolüne uygun dijital süreçler sunar."
+            description="izser, servis taşımacılığı ekosistemindeki farklı kullanıcı tiplerine aynı ekranı dayatmak yerine rolüne uygun dijital süreçler sunar."
           />
 
           <div className="mt-12 grid gap-4 lg:grid-cols-3">
@@ -408,8 +408,8 @@ export default function Home() {
         <div className="site-container relative z-10">
           <SectionHeading
             eyebrow="MOBİL UYGULAMA"
-            title="İzSer'i yalnızca anlatmıyoruz. Gösteriyoruz."
-            description="Gerçek İzSer mobil uygulamasından alınan ekranlarla ilan, araç, belge, mesajlaşma ve hesap yönetimi deneyimini incele."
+            title="izser'i yalnızca anlatmıyoruz. Gösteriyoruz."
+            description="Gerçek izser mobil uygulamasından alınan ekranlarla ilan, araç, belge, mesajlaşma ve hesap yönetimi deneyimini incele."
           />
 
           <div className="mt-14 grid items-center gap-14 lg:grid-cols-[0.9fr_1.1fr]">
@@ -418,7 +418,7 @@ export default function Home() {
 
               <RealPhonePreview
                 src="/app/listings-market.png"
-                alt="İzSer ilan arama ekranı"
+                alt="izser ilan arama ekranı"
               />
             </div>
 
@@ -509,7 +509,7 @@ export default function Home() {
             <div className="order-1 relative lg:order-2">
               <RealPhonePreview
                 src="/app/company-vehicles.png"
-                alt="İzSer şirket araç havuzu"
+                alt="izser şirket araç havuzu"
               />
             </div>
           </div>
@@ -518,7 +518,7 @@ export default function Home() {
             <div>
               <RealPhonePreview
                 src="/app/messages.png"
-                alt="İzSer mesajlar ekranı"
+                alt="izser mesajlar ekranı"
               />
             </div>
 
@@ -530,7 +530,7 @@ export default function Home() {
               <h3 className="mt-4 max-w-[620px] text-[34px] leading-[1.03] font-black tracking-[-0.045em] text-white sm:text-[44px]">
                 Eşleşmeden sonra
                 <br />
-                iletişim İzSer&apos;de devam eder.
+                iletişim izser&apos;de devam eder.
               </h3>
 
               <p className="mt-6 max-w-[590px] text-[12px] leading-7 font-medium text-[#8e9297]">
@@ -575,7 +575,7 @@ export default function Home() {
             <div>
               <div className="lg:sticky lg:top-[120px]">
                 <SectionHeading
-                  eyebrow="İZSER ÖZELLİKLERİ"
+                  eyebrow="izser ÖZELLİKLERİ"
                   title="Sektörün günlük işlerini tek uygulamada topla."
                   description="İlan oluşturmadan araç ve belge yönetimine, başvurulardan mesajlaşmaya kadar operasyonun temel dijital adımlarını aynı platform üzerinden yönet."
                   align="left"
@@ -585,7 +585,7 @@ export default function Home() {
                   <div className="relative aspect-[832/1840] max-h-[530px] w-full">
                     <Image
                       src="/app/profile.png"
-                      alt="İzSer profil ekranı"
+                      alt="izser profil ekranı"
                       fill
                       sizes="(max-width: 1024px) 100vw, 360px"
                       className="object-cover object-top"
@@ -633,7 +633,7 @@ export default function Home() {
         <div className="site-container">
           <SectionHeading
             eyebrow="ÜRÜN TURU"
-            title="İzSer'in temel ekranlarına yakından bak."
+            title="izser'in temel ekranlarına yakından bak."
             description="Uygulamanın gerçek ekranlarından ilan, belge, araç ve profil yönetiminin nasıl göründüğünü keşfet."
           />
 
@@ -660,7 +660,7 @@ export default function Home() {
           <SectionHeading
             eyebrow="NASIL ÇALIŞIR?"
             title="İlk kayıttan eşleşmeye kadar sade bir süreç."
-            description="İzSer, farklı kullanıcı rollerinin servis taşımacılığı süreçlerini anlaşılır ve kontrollü dijital adımlara dönüştürür."
+            description="izser, farklı kullanıcı rollerinin servis taşımacılığı süreçlerini anlaşılır ve kontrollü dijital adımlara dönüştürür."
           />
 
           <div className="mt-14 grid gap-3 lg:grid-cols-5">
@@ -706,15 +706,15 @@ export default function Home() {
 
         <div className="site-container relative z-10">
           <SectionHeading
-            eyebrow="GELECEK ÖZELLİKLER"
-            title="Mobil uygulamadan tam dijital servis ekosistemine."
-            description="İzSer'in sonraki ürün aşamalarında teklif, ihale ve web operasyonlarını aynı dijital altyapının parçaları haline getirmeyi planlıyoruz."
+            eyebrow="GELECEK ÖZELLİK"
+            title="Mobil deneyimi web'e taşıyoruz."
+            description="izser'in sonraki ürün aşamasında, mobil uygulamadaki temel operasyonların masaüstü ve mobil web tarayıcılarından da yönetilebilmesini planlıyoruz."
           />
 
-          <div className="mt-12 grid gap-5 lg:grid-cols-2">
+          <div className="mt-12">
             <article className="future-card rounded-[30px] border border-[#303030] bg-[#0d0d0d] p-7 sm:p-9">
               <div className="flex items-center justify-between gap-4">
-                <span className="rounded-full border border-[#3b82f6]/25 bg-[#3b82f6]/10 px-3 py-1.5 text-[9px] font-black tracking-[0.1em] text-[#60a5fa] uppercase">
+                <span className="rounded-full border border-[#8b5cf6]/25 bg-[#8b5cf6]/10 px-3 py-1.5 text-[9px] font-black tracking-[0.1em] text-[#a78bfa] uppercase">
                   Gelecek Özellik
                 </span>
 
@@ -724,75 +724,32 @@ export default function Home() {
               </div>
 
               <h3 className="mt-10 max-w-[500px] text-[27px] leading-[1.08] font-black tracking-[-0.045em] text-white sm:text-[34px]">
-                Dijital İhale &
-                <br />
-                Teklif Toplama Sistemi
-              </h3>
-
-              <p className="mt-6 max-w-[570px] text-[12px] leading-6 font-medium text-[#92969b]">
-                Kurumsal kullanıcıların servis ihtiyaçlarını
-                dijital olarak tanımlayabileceği, uygun hizmet
-                sağlayıcıların teklif sunabileceği ve tekliflerin
-                sistem üzerinden karşılaştırılıp
-                değerlendirilebileceği yeni nesil iş akışı.
-              </p>
-
-              <div className="mt-8 grid gap-3 sm:grid-cols-2">
-                <FutureItem text="Güzergâh ve servis ihtiyacı" />
-                <FutureItem text="Araç tipi ve araç sayısı" />
-                <FutureItem text="Çalışma günleri ve başlangıç" />
-                <FutureItem text="Dijital fiyat teklifleri" />
-                <FutureItem text="Teklif karşılaştırma" />
-                <FutureItem text="Süreç ve sonuç takibi" />
-              </div>
-
-              <div className="mt-9 border-t border-[#262626] pt-6">
-                <p className="text-[9px] leading-5 font-semibold text-[#65696e]">
-                  Bu özellik İzSer ürün yol haritasındadır.
-                  Mevcut mobil uygulamada aktif bir ihale hizmeti
-                  olarak sunulmamaktadır.
-                </p>
-              </div>
-            </article>
-
-            <article className="future-card rounded-[30px] border border-[#303030] bg-[#0d0d0d] p-7 sm:p-9">
-              <div className="flex items-center justify-between gap-4">
-                <span className="rounded-full border border-[#8b5cf6]/25 bg-[#8b5cf6]/10 px-3 py-1.5 text-[9px] font-black tracking-[0.1em] text-[#a78bfa] uppercase">
-                  Gelecek Özellik
-                </span>
-
-                <span className="text-[11px] font-black text-[#474b4f]">
-                  02
-                </span>
-              </div>
-
-              <h3 className="mt-10 max-w-[500px] text-[27px] leading-[1.08] font-black tracking-[-0.045em] text-white sm:text-[34px]">
-                İzSer Web
+                izser Web
                 <br />
                 Operasyon Platformu
               </h3>
 
-              <p className="mt-6 max-w-[570px] text-[12px] leading-6 font-medium text-[#92969b]">
-                Mobil uygulamadaki temel İzSer işlemlerinin
+              <p className="mt-6 max-w-[670px] text-[12px] leading-6 font-medium text-[#92969b]">
+                Mobil uygulamadaki temel izser işlemlerinin
                 ilerleyen aşamalarda masaüstü ve mobil tarayıcı
                 üzerinden de yönetilebilmesi planlanıyor.
               </p>
 
-              <div className="mt-8 grid gap-3 sm:grid-cols-2">
+              <div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
                 <FutureItem text="İlan yönetimi" />
                 <FutureItem text="Araç yönetimi" />
                 <FutureItem text="Belge süreçleri" />
                 <FutureItem text="Başvuru yönetimi" />
                 <FutureItem text="Mesajlaşma" />
-                <FutureItem text="İhale ve teklifler" />
                 <FutureItem text="Kurumsal ekipler" />
+                <FutureItem text="Bildirimler" />
                 <FutureItem text="Operasyon geçmişi" />
               </div>
 
               <div className="mt-9 border-t border-[#262626] pt-6">
                 <p className="text-[9px] leading-5 font-semibold text-[#65696e]">
                   Mobil uygulamada yapılabilen temel işlemlerin
-                  önemli bir bölümünün gelecekte İzSer Web
+                  önemli bir bölümünün gelecekte izser Web
                   üzerinden de kullanılabilmesi hedeflenmektedir.
                 </p>
               </div>
@@ -800,13 +757,12 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       <section className="section-padding border-b border-[#1d1d1d] bg-[#050505]">
         <div className="site-container">
           <SectionHeading
             eyebrow="PLATFORMUN ROLÜ"
             title="Taşımayı değil, dijital süreci kolaylaştırıyoruz."
-            description="İzSer'in rolü taşıma hizmeti vermek değil; sektör paydaşlarının birbirlerini bulmasını, iletişim kurmasını ve dijital süreçlerini daha düzenli yönetmesini sağlayan teknoloji altyapısını sunmaktır."
+            description="izser'in rolü taşıma hizmeti vermek değil; sektör paydaşlarının birbirlerini bulmasını, iletişim kurmasını ve dijital süreçlerini daha düzenli yönetmesini sağlayan teknoloji altyapısını sunmaktır."
           />
 
           <div className="relative mt-12 grid gap-5 lg:grid-cols-2">
@@ -817,7 +773,7 @@ export default function Home() {
                 </span>
 
                 <h3 className="text-[18px] font-black text-white">
-                  İZSER ne yapar?
+                  izser ne yapar?
                 </h3>
               </div>
 
@@ -845,7 +801,7 @@ export default function Home() {
                 </span>
 
                 <h3 className="text-[18px] font-black text-white">
-                  İZSER ne yapmaz?
+                  izser ne yapmaz?
                 </h3>
               </div>
 
@@ -874,7 +830,7 @@ export default function Home() {
               Hizmetin kapsamı, bedeli, kalitesi, zamanı ve
               taraflar arasındaki hukuki ilişki ilgili hizmet
               alan ile hizmet sağlayıcı arasındadır. Ayrıntılı
-              hükümler İzSer Kullanım Koşulları ve Üyelik
+              hükümler izser Kullanım Koşulları ve Üyelik
               Sözleşmesi&apos;nde yer alır.
             </p>
           </div>
@@ -896,7 +852,7 @@ export default function Home() {
                 </p>
 
                 <h2 className="mt-4 max-w-[620px] text-[34px] leading-[1.02] font-black tracking-[-0.045em] text-white sm:text-[46px]">
-                  İzSer hakkında
+                  izser hakkında
                   <br />
                   bizimle iletişime geç.
                 </h2>
@@ -912,7 +868,7 @@ export default function Home() {
                     href={siteContact.social.instagram.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="İZSER Instagram hesabı"
+                    aria-label="izser Instagram hesabı"
                     className="flex h-11 w-11 items-center justify-center rounded-[14px] border border-[#303030] bg-[#101010] text-[#babdc1] transition-all hover:-translate-y-1 hover:border-[#505050] hover:bg-[#171717] hover:text-white"
                   >
                     <InstagramIcon className="h-5 w-5" />
@@ -922,7 +878,7 @@ export default function Home() {
                     href={siteContact.social.facebook.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="İZSER Facebook hesabı"
+                    aria-label="izser Facebook hesabı"
                     className="flex h-11 w-11 items-center justify-center rounded-[14px] border border-[#303030] bg-[#101010] text-[#babdc1] transition-all hover:-translate-y-1 hover:border-[#505050] hover:bg-[#171717] hover:text-white"
                   >
                     <FacebookIcon className="h-5 w-5" />

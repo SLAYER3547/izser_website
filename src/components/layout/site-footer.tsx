@@ -27,7 +27,7 @@ export function SiteFooter() {
 
             <div className="mt-6 max-w-[440px] rounded-xl border border-[#292929] bg-[#0d0d0d] px-4 py-3">
               <p className="text-[10px] leading-5 font-medium text-[#777b80]">
-                İZSER taşıma hizmeti sağlayıcısı değildir.
+                izser taşıma hizmeti sağlayıcısı değildir.
                 Platform, sektör paydaşlarının dijital ortamda
                 birbirlerini bulmasına ve süreçlerini
                 yönetmesine yardımcı olur.
@@ -37,7 +37,7 @@ export function SiteFooter() {
             <div className="mt-5 flex items-center gap-2">
               <SocialLink
                 href={siteContact.social.instagram.href}
-                label="İZSER Instagram hesabı"
+                label="izser Instagram hesabı"
                 icon={
                   <InstagramIcon className="h-[18px] w-[18px]" />
                 }
@@ -45,7 +45,7 @@ export function SiteFooter() {
 
               <SocialLink
                 href={siteContact.social.facebook.href}
-                label="İZSER Facebook hesabı"
+                label="izser Facebook hesabı"
                 icon={
                   <FacebookIcon className="h-[18px] w-[18px]" />
                 }
@@ -154,13 +154,17 @@ export function SiteFooter() {
               <FooterLink href="/acik-riza">
                 Açık Rıza Metni
               </FooterLink>
+
+              <FooterLink href="/hesap-silme">
+                Hesap Silme
+              </FooterLink>
             </div>
           </div>
         </div>
 
         <div className="mt-12 flex flex-col gap-4 border-t border-[#202020] pt-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-[9px] font-medium text-[#62666b]">
-            © {new Date().getFullYear()} İZSER Teknoloji
+            © {new Date().getFullYear()} izser Teknoloji
             Ulaşım Hizmetleri Ticaret Limited Şirketi.
           </p>
 

@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Hakkımızda",
   description:
-    "İZSER'in servis taşımacılığı sektörüne yönelik dijital platform yaklaşımı, amacı ve ürün vizyonu.",
+    "izser'in servis taşımacılığı sektörüne yönelik dijital platform yaklaşımı, amacı ve ürün vizyonu.",
   alternates: {
     canonical: "/hakkimizda",
   },
@@ -27,13 +27,13 @@ const principles = [
     number: "03",
     title: "Rol bazlı deneyim",
     description:
-      "Şoför, araç sahibi ve işverenin ihtiyaçları farklıdır. İzSer her kullanıcı tipine kendi görevlerine uygun deneyim sunar.",
+      "Şoför, araç sahibi ve işverenin ihtiyaçları farklıdır. izser her kullanıcı tipine kendi görevlerine uygun deneyim sunar.",
   },
   {
     number: "04",
     title: "Gelişen platform",
     description:
-      "Mobil uygulamayla başlayan ürün yapısını gelecekte web operasyonları, dijital teklif ve ihale süreçleriyle genişletmeyi planlıyoruz.",
+      "Mobil uygulamayla başlayan ürün yapısını gelecekte web operasyonlarıyla genişletmeyi planlıyoruz.",
   },
 ];
 
@@ -82,7 +82,7 @@ export default function AboutPage() {
           </h1>
 
           <p className="mt-8 max-w-[720px] text-[13px] leading-7 font-medium text-[#969a9f] sm:text-[15px]">
-            İZSER; şoförleri, araç sahiplerini ve işverenleri
+            izser; şoförleri, araç sahiplerini ve işverenleri
             servis taşımacılığı sektöründeki dijital süreçlerde
             bir araya getirmek amacıyla geliştirilen teknoloji
             platformudur.
@@ -111,7 +111,7 @@ export default function AboutPage() {
           <div className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
             <div>
               <p className="text-[9px] font-black tracking-[0.16em] text-[#707479] uppercase">
-                NEDEN İZSER?
+                NEDEN izser?
               </p>
 
               <h2 className="mt-5 text-[34px] leading-[1.03] font-black tracking-[-0.045em] text-white sm:text-[44px]">
@@ -132,7 +132,7 @@ export default function AboutPage() {
               </p>
 
               <p className="mt-6 text-[13px] leading-7 font-medium text-[#999da2]">
-                İZSER bu tarafları yalnızca bir ilan ekranında
+                izser bu tarafları yalnızca bir ilan ekranında
                 buluşturmayı değil; araç, belge, başvuru, eşleşme,
                 mesajlaşma ve kurumsal süreçleri birbirine bağlı
                 dijital iş akışlarına dönüştürmeyi amaçlar.
@@ -140,7 +140,7 @@ export default function AboutPage() {
 
               <div className="mt-8 rounded-[22px] border border-[#292929] bg-[#0d0d0d] p-5">
                 <p className="text-[11px] leading-6 font-medium text-[#b2b5b9]">
-                  İZSER taşıma hizmeti veren bir firma değildir.
+                  izser taşıma hizmeti veren bir firma değildir.
                   Platformun temel görevi sektör paydaşlarının
                   birbirlerini bulmasına ve dijital süreçlerini
                   yönetmesine yardımcı olan teknoloji altyapısını
@@ -173,27 +173,19 @@ export default function AboutPage() {
             {principles.map(
               (principle) => (
                 <article
-                  key={
-                    principle.number
-                  }
+                  key={principle.number}
                   className="rounded-[24px] border border-[#292929] bg-[#0d0d0d] p-6"
                 >
                   <span className="text-[10px] font-black tracking-[0.12em] text-[#55595d]">
-                    {
-                      principle.number
-                    }
+                    {principle.number}
                   </span>
 
                   <h3 className="mt-7 text-[18px] font-black tracking-[-0.025em] text-white">
-                    {
-                      principle.title
-                    }
+                    {principle.title}
                   </h3>
 
                   <p className="mt-4 text-[11px] leading-6 font-medium text-[#898d92]">
-                    {
-                      principle.description
-                    }
+                    {principle.description}
                   </p>
                 </article>
               ),
@@ -218,9 +210,7 @@ export default function AboutPage() {
             {audiences.map(
               (audience) => (
                 <article
-                  key={
-                    audience.title
-                  }
+                  key={audience.title}
                   className="relative overflow-hidden rounded-[25px] border border-[#292929] bg-[#0d0d0d] p-6"
                 >
                   <div
@@ -242,15 +232,11 @@ export default function AboutPage() {
                   />
 
                   <h3 className="mt-7 text-[21px] font-black tracking-[-0.03em] text-white">
-                    {
-                      audience.title
-                    }
+                    {audience.title}
                   </h3>
 
                   <p className="mt-4 text-[11px] leading-6 font-medium text-[#8c9095]">
-                    {
-                      audience.text
-                    }
+                    {audience.text}
                   </p>
                 </article>
               ),
@@ -271,13 +257,13 @@ export default function AboutPage() {
                 </p>
 
                 <h2 className="mt-5 max-w-[700px] text-[34px] leading-[1.03] font-black tracking-[-0.045em] text-white sm:text-[46px]">
-                  İzSer&apos;in sonraki adımlarını keşfet.
+                  izser&apos;in sonraki adımlarını keşfet.
                 </h2>
 
                 <p className="mt-5 max-w-[650px] text-[12px] leading-6 font-medium text-[#8d9196]">
-                  Web operasyon platformu, dijital teklif ve
-                  ihale süreçleri İzSer ürün yol haritasının
-                  önemli parçaları arasında.
+                  Mobil uygulamada yürütülen temel süreçlerin
+                  gelecekte web üzerinden de yönetilebilmesi
+                  izser ürün yol haritasının önemli bir parçası.
                 </p>
               </div>
 

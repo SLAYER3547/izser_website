@@ -8,10 +8,10 @@ export const dynamic =
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name:
-      "İZSER | Dijital Servis Platformu",
+      "izser | Dijital Servis Platformu",
 
     short_name:
-      "İZSER",
+      "izser",
 
     description:
       "Servis taşımacılığı sektöründeki şoförleri, araç sahiplerini ve işverenleri dijital süreçlerde bir araya getiren teknoloji platformu.",

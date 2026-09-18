@@ -11,10 +11,10 @@ const organizationJsonLd = {
     "https://izser.com/#organization",
 
   name:
-    "İZSER Teknoloji Ulaşım Hizmetleri Ticaret Limited Şirketi",
+    "izser Teknoloji Ulaşım Hizmetleri Ticaret Limited Şirketi",
 
   alternateName:
-    "İZSER",
+    "izser",
 
   url:
     "https://izser.com",
@@ -85,10 +85,10 @@ const websiteJsonLd = {
     "https://izser.com",
 
   name:
-    "İZSER",
+    "izser",
 
   alternateName:
-    "İZSER Dijital Servis Platformu",
+    "izser Dijital Servis Platformu",
 
   description:
     "Servis taşımacılığı sektöründeki şoförleri, araç sahiplerini ve işverenleri dijital ortamda bir araya getiren teknoloji platformu.",

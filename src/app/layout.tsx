@@ -16,17 +16,17 @@ export const metadata: Metadata = {
 
   title: {
     default:
-      "İZSER | Servis Taşımacılığının Dijital Platformu",
+      "izser | Servis Taşımacılığının Dijital Platformu",
 
     template:
-      "%s | İZSER",
+      "%s | izser",
   },
 
   description:
     "Şoförleri, araç sahiplerini ve işverenleri dijital ortamda bir araya getiren servis taşımacılığı teknoloji platformu.",
 
   keywords: [
-    "İZSER",
+    "izser",
     "servis taşımacılığı",
     "servis işi",
     "şoför",
@@ -34,20 +34,19 @@ export const metadata: Metadata = {
     "işveren",
     "personel servisi",
     "servis ilanları",
-    "servis ihale sistemi",
     "taşımacılık platformu",
     "servis aracı",
     "servis şoförü",
   ],
 
   applicationName:
-    "İZSER",
+    "izser",
 
   creator:
-    "İZSER Teknoloji Ulaşım Hizmetleri Ticaret Limited Şirketi",
+    "izser Teknoloji Ulaşım Hizmetleri Ticaret Limited Şirketi",
 
   publisher:
-    "İZSER Teknoloji Ulaşım Hizmetleri Ticaret Limited Şirketi",
+    "izser Teknoloji Ulaşım Hizmetleri Ticaret Limited Şirketi",
 
   category:
     "technology",
@@ -65,10 +64,10 @@ export const metadata: Metadata = {
       "https://izser.com",
 
     siteName:
-      "İZSER",
+      "izser",
 
     title:
-      "İZSER | Servis Taşımacılığının Dijital Platformu",
+      "izser | Servis Taşımacılığının Dijital Platformu",
 
     description:
       "Şoförleri, araç sahiplerini ve işverenleri dijital ortamda bir araya getiren servis taşımacılığı teknoloji platformu.",
@@ -83,7 +82,7 @@ export const metadata: Metadata = {
         height: 630,
 
         alt:
-          "İZSER - Servis sektörünün dijital çalışma ağı",
+          "izser - Servis sektörünün dijital çalışma ağı",
       },
     ],
   },
@@ -93,7 +92,7 @@ export const metadata: Metadata = {
       "summary_large_image",
 
     title:
-      "İZSER | Servis Taşımacılığının Dijital Platformu",
+      "izser | Servis Taşımacılığının Dijital Platformu",
 
     description:
       "Şoförleri, araç sahiplerini ve işverenleri dijital ortamda bir araya getiren servis taşımacılığı teknoloji platformu.",

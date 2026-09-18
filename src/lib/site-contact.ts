@@ -20,7 +20,7 @@ export const siteContact = {
 
     facebook: {
       label: "Facebook",
-      username: "İZSER",
+      username: "izser",
       href:
         "https://www.facebook.com/share/19R4jHu5Yr/",
     },

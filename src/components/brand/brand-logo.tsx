@@ -18,13 +18,13 @@ export function BrandLogo({
   return (
     <Link
       href={href}
-      aria-label="İZSER ana sayfa"
+      aria-label="izser ana sayfa"
       className="inline-flex shrink-0 items-center"
     >
       <div className="flex flex-col items-start">
         <Image
           src="/brand/izser-logo-horizontal.png"
-          alt="İZSER"
+          alt="izser"
           width={384}
           height={182}
           priority={!isFooter}

@@ -94,7 +94,7 @@ export default function GlobalError({
                 lineHeight: 1.7,
               }}
             >
-              Sayfayı tekrar yükleyebilir veya İzSer ana sayfasına
+              Sayfayı tekrar yükleyebilir veya izser ana sayfasına
               dönebilirsin.
             </p>
 

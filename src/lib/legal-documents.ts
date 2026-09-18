@@ -25,7 +25,7 @@ export const legalDocuments: Record<
     title: "Kullanım Koşulları ve Üyelik Sözleşmesi",
     shortTitle: "Kullanım Koşulları",
     description:
-      "İZSER mobil uygulaması ve platform hizmetlerinin kullanımına ilişkin üyelik esasları, haklar ve yükümlülükler.",
+      "izser mobil uygulaması ve platform hizmetlerinin kullanımına ilişkin üyelik esasları, haklar ve yükümlülükler.",
     documentCode: "UKS-001",
     version: "1.0",
     effectiveDate: "12.08.2026",
@@ -37,7 +37,7 @@ export const legalDocuments: Record<
     title: "KVKK Aydınlatma Metni",
     shortTitle: "KVKK Aydınlatma Metni",
     description:
-      "İZSER tarafından kişisel verilerin işlenmesine ilişkin 6698 sayılı KVKK kapsamındaki bilgilendirme metni.",
+      "izser tarafından kişisel verilerin işlenmesine ilişkin 6698 sayılı KVKK kapsamındaki bilgilendirme metni.",
     documentCode: "KVKK-AM-001",
     version: "1.0",
     effectiveDate: "12.08.2026",
@@ -49,7 +49,7 @@ export const legalDocuments: Record<
     title: "Gizlilik Politikası",
     shortTitle: "Gizlilik Politikası",
     description:
-      "İZSER platformunda gizlilik, veri güvenliği ve kullanıcı bilgilerinin korunmasına ilişkin politika.",
+      "izser platformunda gizlilik, veri güvenliği ve kullanıcı bilgilerinin korunmasına ilişkin politika.",
     documentCode: "GP-001",
     version: "1.0",
     effectiveDate: "12.08.2026",
@@ -61,7 +61,7 @@ export const legalDocuments: Record<
     title: "Çerez Politikası",
     shortTitle: "Çerez Politikası",
     description:
-      "İZSER web hizmetlerinde kullanılan çerezler ve benzeri teknolojilere ilişkin bilgilendirme.",
+      "izser web hizmetlerinde kullanılan çerezler ve benzeri teknolojilere ilişkin bilgilendirme.",
     documentCode: "KVKK-ÇP-001",
     version: "1.0",
     effectiveDate: "12.08.2026",

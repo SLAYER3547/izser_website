@@ -31,7 +31,7 @@ export default function NotFound() {
             Bağlantı değiştirilmiş,
             kaldırılmış veya adres
             hatalı girilmiş olabilir.
-            Ana sayfaya dönerek İzSer
+            Ana sayfaya dönerek izser
             platformunu keşfetmeye
             devam edebilirsin.
           </p>

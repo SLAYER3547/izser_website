@@ -268,7 +268,7 @@ export function MobileNavigation() {
           >
             <div className="px-3 pb-2 pt-2">
               <p className="text-[8px] font-black tracking-[0.15em] text-[#62666b] uppercase">
-                İZSER
+                izser
               </p>
 
               <p className="mt-1 text-[12px] font-bold text-[#d5d7da]">

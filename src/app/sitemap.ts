@@ -67,6 +67,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url:
+        `${baseUrl}/hesap-silme/`,
+
+      lastModified:
+        buildDate,
+
+      changeFrequency:
+        "monthly",
+
+      priority:
+        0.7,
+    },
+    {
+      url:
         `${baseUrl}/kullanim-kosullari/`,
 
       lastModified:

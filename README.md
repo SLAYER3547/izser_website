@@ -2,6 +2,8 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
+[Yayın öncesi toplu test ve yayın onayı kuralları](AGENTS.md)
+
 First, run the development server:
 
 ```bash
